@@ -1,1 +1,2 @@
-# [August 2016] Principle of
+# [August 2016] Principle of Least Privilege
+Only the minimum necessary rights should be assigned to a subject that requests access to a resource, and these rights should be in effect for the shortest duration necessary. If a subject does not need an access right, the subject should not have that right. This is analogue of the "need-to-know" rule, in that if a subject does not need access to an object to perform its task, it should not have the right to access that object. If a subject needs to append to an object but not alter existing information contained in the object, it should be given append rights and not write rights.
