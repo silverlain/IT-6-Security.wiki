@@ -13,12 +13,6 @@ A security model that defines what is allowed and rejects everything else should
 # [August 2016] Establish Secure Defaults
 The default settings for any application should be secure, and must require the user to opt out or opt in to certain settings which increase risk. For example, password aging and complexity requirements should be enabled by default.
 
-# [August 2016] Keep Security Simple
-Overly complex approaches to security or attempts to provide security through obfuscation increase code complexity and tend to increase the attack surface area of an application. For example, it is more secure and faster to simply use global variables with an appropriate mutex mechanism to protect against race conditions rather than having a slew of singleton beans running on a separate middleware server.
-
-# [August 2016] Detect Intrusions
-Logging security-relevant events, having procedures to monitor the logs regularly, and properly responding to an intrusion once detected are critical components of an effective intrusion detection strategy. Not detecting intrusions allows the attacker an unlimited time to perfect an attack.
-
 # [August 2016] Don't Trust Infrastructure
 Even if using market standard web servers, application servers, or databases, don't rely solely on the security mechanisms provided by those servers. If a container is compromised, then all applications deployed on the container are affected. Every application should authenticate and authorize every action from surrounding systems.
 
@@ -27,3 +21,9 @@ All services from third parties, even those from large and reputable companies, 
 
 # [August 2016] Don't Trust Input
 All input from all users could be compromised or result in adverse consequences either unintentionally or maliciously. User input should never be trusted.
+
+# [August 2016] Keep Security Simple
+Overly complex approaches to security or attempts to provide security through obfuscation increase code complexity and tend to increase the attack surface area of an application. For example, it is more secure and faster to simply use global variables with an appropriate mutex mechanism to protect against race conditions rather than having a slew of singleton beans running on a separate middleware server.
+
+# [August 2016] Detect Intrusions
+Logging security-relevant events, having procedures to monitor the logs regularly, and properly responding to an intrusion once detected are critical components of an effective intrusion detection strategy. Not detecting intrusions allows the attacker an unlimited time to perfect an attack.
