@@ -15,3 +15,6 @@ Overly complex approaches to security or attempts to provide security through ob
 
 # [August 2016] Detect Intrusions
 Logging security-relevant events, having procedures to monitor the logs regularly, and properly responding to an intrusion once detected are critical components of an effective intrusion detection strategy. Not detecting intrusions allows the attacker an unlimited time to perfect an attack.
+
+# [August 2016] Don't Trust Infrastructure
+Even if using market standard web servers, application servers, or databases, don't rely solely on the security mechanisms provided by those servers. If a container is compromised, then all applications deployed on the container are affected. Every application should authenticate and authorize every action from surrounding systems.
